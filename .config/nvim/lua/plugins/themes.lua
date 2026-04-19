@@ -26,15 +26,24 @@ return
 				contrast = "hard",
 				palette_overrides = {},
 				overrides = {
-					["String"] = { fg = "#99FF20" },
-					["@string"] = { fg = "#99FF20" },
-
-					["Type"] = { fg = "#9090FF" },
-					["Function"] = { fg = "#EED030" },
-
-					["Identifier"] = { fg = "#75EEFF" },
-					
-					["@variable"] = { fg = "#00AAD0" },
+					["String"] = {
+                                                fg = "#99FF20"
+                                        },
+					["@string"] = {
+                                                fg = "#99FF20"
+                                        },
+					["Type"] = {
+                                                fg = "#9090FF"
+                                        },
+					["Function"] = {
+                                                fg = "#EED030"
+                                        },
+					["Identifier"] = {
+                                                fg = "#75EEFF"
+                                        },
+					["@variable"] = {
+                                                fg = "#00AAD0"
+                                        },
 					["@variable.parameter"] = {
 						italic = true,
 						fg = "#B9D3EB",
@@ -43,11 +52,15 @@ return
 						italic = true,
 						fg = "#B9D3EB",
 					},
-
-					["@constant"] = { fg = "#00AAD0" },
-
-					["Boolean"] = { fg = "#FF20FF" },
-					["StorageClass"] = { fg = "#E950A0" },
+					["@constant"] = {
+                                                fg = "#00AAD0"
+                                        },
+					["Boolean"] = {
+                                                fg = "#FF20FF"
+                                        },
+					["StorageClass"] = {
+                                                fg = "#E950A0"
+                                        },
 				},
 				dim_inactive = false,
 				transparent_mode = true
