@@ -9,11 +9,11 @@ return
                 },
         },
         {
-                "L3MON4D4/LuaSnip",
+                "L3MON4D3/LuaSnip",
                 lazy = true,
                 dependencies = {
-                        "saadparwaizi/cmp_luasnip",
-                        "rafamadrizz/friendly-snippets",
+                        "saadparwaiz1/cmp_luasnip",
+                        "rafamadriz/friendly-snippets",
                 },
                 ft = "lua",
                 event = "InsertEnter",
